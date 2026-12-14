@@ -1,8 +1,8 @@
 # The Honest Excuse
 
-[![make.fun](https://make.fun/badge/u-jackxyz72-the-honest-excuse-edcdb268.svg)](https://make.fun/c/u-jackxyz72-the-honest-excuse-edcdb268)
-[![rank](https://make.fun/badge/lixiong8703/honest-excuse-deadline/rank.svg)](https://make.fun/c/u-jackxyz72-the-honest-excuse-edcdb268)
-[![reward](https://make.fun/badge/lixiong8703/honest-excuse-deadline/reward.svg)](https://make.fun/c/u-jackxyz72-the-honest-excuse-edcdb268)
+[![make.fun · u-jackxyz72-the-honest-excuse-edcdb268](https://make.fun/badge/u-jackxyz72-the-honest-excuse-edcdb268.svg)](https://make.fun/c/u-jackxyz72-the-honest-excuse-edcdb268)
+[![rank](https://make.fun/badge/u-jackxyz72-the-honest-excuse-edcdb268/lixiong8703/honest-excuse-deadline/rank.svg)](https://make.fun/c/u-jackxyz72-the-honest-excuse-edcdb268)
+[![reward](https://make.fun/badge/u-jackxyz72-the-honest-excuse-edcdb268/lixiong8703/honest-excuse-deadline/reward.svg)](https://make.fun/c/u-jackxyz72-the-honest-excuse-edcdb268)
 
 Entry for the make.fun competition
 [The Honest Excuse](https://make.fun/c/u-jackxyz72-the-honest-excuse-edcdb268):
